@@ -1,0 +1,20 @@
+{
+  "name": "ical",
+  "package": "ical",
+  "version": "1.0.0",
+  "title": "مكتبة ical — مكتبة ical للغة APL للغة APL",
+  "description": "مكتبة ical للغة APL. كلمات عربية للغة APL تلف حزمة ical.",
+  "entry": "ical_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ical"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ical"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ical"
+}
