@@ -3,7 +3,7 @@
  "package": "ical",
  "version": "1.0.0",
  "title": "مكتبة ical للغة APL",
- "description": "مكتبة ical للغة APL. كلمات عربية للغة APL تلف حزمة ical.",
+ "description": "التعامل مع تقويم iCalendar بأسماء عربية: الأولويات وتحليل المعاملات.",
  "entry": "ical_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
